@@ -147,6 +147,12 @@ h1 {
     position: relative;
 }
 
+.image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .image-container img {
     width: 100%;
     border-radius: 12px;
@@ -159,12 +165,11 @@ h1 {
 }
 
 .cert-tags {
-    position: absolute;
-    bottom: -20px;
-    left: -20px;
+    margin-top: 20px;
     display: flex;
-    flex-direction: column;
+    justify-content: center;
     gap: 15px;
+    flex-wrap: wrap;
 }
 
 .cert {
@@ -209,9 +214,27 @@ h1 {
 
 .stack-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 30px;
 }
+
+/* 5-item stack: 3 on top row, 2 centered on bottom */
+.stack-grid-5 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 1024px) {
+    .stack-grid-5 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .stack-grid-5 {
+        grid-template-columns: 1fr;
+    }
+}
+
 
 .stack-card {
     padding: 40px;
@@ -412,17 +435,7 @@ h1 {
     gap: 30px;
 }
 
-.social-links i {
-    width: 24px;
-    height: 24px;
-    opacity: 0.6;
-    transition: 0.3s ease;
-}
 
-.social-links i:hover {
-    opacity: 1;
-    color: var(--accent-color);
-}
 
 /* Responsive Design */
 @media (max-width: 1024px) {
