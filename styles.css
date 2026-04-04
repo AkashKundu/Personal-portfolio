@@ -147,12 +147,15 @@ h1 {
     position: relative;
 }
 
+<<<<<<< HEAD
 .image-container {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
+=======
+>>>>>>> origin/main
 .image-container img {
     width: 100%;
     border-radius: 12px;
@@ -165,11 +168,20 @@ h1 {
 }
 
 .cert-tags {
+<<<<<<< HEAD
     margin-top: 20px;
     display: flex;
     justify-content: center;
     gap: 15px;
     flex-wrap: wrap;
+=======
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+>>>>>>> origin/main
 }
 
 .cert {
@@ -214,6 +226,7 @@ h1 {
 
 .stack-grid {
     display: grid;
+<<<<<<< HEAD
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 30px;
 }
@@ -236,6 +249,12 @@ h1 {
 }
 
 
+=======
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+>>>>>>> origin/main
 .stack-card {
     padding: 40px;
     transition: 0.4s ease;
@@ -435,7 +454,21 @@ h1 {
     gap: 30px;
 }
 
+<<<<<<< HEAD
 
+=======
+.social-links i {
+    width: 24px;
+    height: 24px;
+    opacity: 0.6;
+    transition: 0.3s ease;
+}
+
+.social-links i:hover {
+    opacity: 1;
+    color: var(--accent-color);
+}
+>>>>>>> origin/main
 
 /* Responsive Design */
 @media (max-width: 1024px) {
