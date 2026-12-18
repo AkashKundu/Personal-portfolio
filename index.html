@@ -1,349 +1,882 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akash Kundu | Scrum Master & QA Leader</title>
-    <meta name="description" content="Portfolio of Akash Kundu - Scrum Master, QA Leader, and AI Automation Specialist. Bridging Management with Modern AI.">
-    <link rel="stylesheet" href="styles.css">
-<<<<<<< HEAD
-    <!-- Favicon -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2300FFC2'/></svg>">
-    <!-- Lucide Icons CDN -->
+    <title>Akash Kundu — Business Systems Manager</title>
+    <meta name="description" content="Akash Kundu — Technology professional with 6+ years of experience across software quality assurance, Agile delivery, team leadership and enterprise systems. Based in Dhaka, Bangladesh.">
+    <meta name="keywords" content="Akash Kundu, Business Systems Manager, Agile, Scrum Master, QA Engineer, Dhaka, Bangladesh">
+    <meta property="og:title" content="Akash Kundu — Business Systems Manager">
+    <meta property="og:description" content="Bringing clarity, structure and quality to software delivery.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@0.344.0/dist/umd/lucide.min.js"></script>
-=======
-    <!-- Lucide Icons CDN -->
-    <script src="https://unpkg.com/lucide@latest"></script>
->>>>>>> origin/main
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%230D9488'/><text y='72' x='50' text-anchor='middle' font-size='58' font-family='Manrope,sans-serif' font-weight='800' fill='%23F8FAFC'>AK</text></svg>">
 </head>
 <body>
 
-    <!-- Sticky Header -->
-    <header id="main-header">
-        <nav class="container nav-wrapper">
-            <div class="logo">AKASH KUNDU</div>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#ai-stack">AI Stack</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <!-- ═══════════════════════════════════════════
+         NAVIGATION
+    ═══════════════════════════════════════════ -->
+    <header id="navbar" role="banner">
+        <nav class="nav-container" aria-label="Primary navigation">
+            <a href="#hero" class="nav-logo" aria-label="Akash Kundu — Home">
+                <div class="logo-mark" aria-hidden="true">AK</div>
+                <span class="logo-name">Akash Kundu</span>
+            </a>
+
+            <ul class="nav-links" id="nav-menu" role="menubar">
+                <li role="none"><a href="#hero"            class="nav-link" role="menuitem">Home</a></li>
+                <li role="none"><a href="#about"           class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="#experience"      class="nav-link" role="menuitem">Experience</a></li>
+                <li role="none"><a href="#work"            class="nav-link" role="menuitem">Selected Work</a></li>
+                <li role="none"><a href="#skills"          class="nav-link" role="menuitem">Skills</a></li>
+                <li role="none"><a href="#credentials"     class="nav-link" role="menuitem">Credentials</a></li>
+                <li role="none"><a href="#recommendations" class="nav-link" role="menuitem">Recommendations</a></li>
+                <li role="none"><a href="#contact"         class="nav-link" role="menuitem">Contact</a></li>
             </ul>
-            <div class="header-actions">
-                <a href="resume-placeholder.pdf" download="Akash_Kundu_Resume.pdf" class="btn btn-primary" id="resume-btn">DOWNLOAD RESUME</a>
-                <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle colour theme" title="Toggle theme">
+                    <i data-lucide="sun"  class="icon-sun"  aria-hidden="true"></i>
+                    <i data-lucide="moon" class="icon-moon" aria-hidden="true"></i>
+                </button>
+                <a href="Akash_Kundu_Resume.pdf" download="Akash_Kundu_Resume.pdf" class="btn btn-resume" id="resume-btn">
+                    <i data-lucide="download" aria-hidden="true"></i>
+                    Resume
+                </a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <i data-lucide="menu"  class="icon-menu"  aria-hidden="true"></i>
+                    <i data-lucide="x"     class="icon-close" aria-hidden="true"></i>
                 </button>
             </div>
         </nav>
     </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="home" class="section hero">
-            <div class="container hero-grid">
-                <div class="hero-content" data-reveal>
-                    <p class="accent-text subheader">ARCHITECTURAL APPROACH</p>
-                    <h1>Bridging <br>Management with <br><span class="accent-text">Modern AI.</span></h1>
-                    <p class="hero-description">
-<<<<<<< HEAD
-                        Bridging the gap between robust quality assurance and Agile excellence. With <strong class="accent-text">7+ years</strong> of experience and <strong class="accent-text">30+ ERP modules</strong> successfully released, I lead teams through complex delivery cycles using a blend of SQA precision and Scrum leadership. Certified PSM I, ISTQB, and ACMP 4.0 professional dedicated to optimizing software lifecycles.
-=======
-                        I specialize in orchestrating high-performance engineering teams through rigorous <strong>Scrum ceremonies</strong> and meticulous <strong>backlog refinement</strong>. My approach isn't just about moving tickets; it's about structural integrity in the delivery pipeline.
+    <!-- Mobile menu overlay -->
+    <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true">
+        <ul class="mobile-nav-links" role="menu">
+            <li><a href="#hero"            class="mobile-nav-link" role="menuitem">Home</a></li>
+            <li><a href="#about"           class="mobile-nav-link" role="menuitem">About</a></li>
+            <li><a href="#experience"      class="mobile-nav-link" role="menuitem">Experience</a></li>
+            <li><a href="#work"            class="mobile-nav-link" role="menuitem">Selected Work</a></li>
+            <li><a href="#skills"          class="mobile-nav-link" role="menuitem">Skills</a></li>
+            <li><a href="#credentials"     class="mobile-nav-link" role="menuitem">Credentials</a></li>
+            <li><a href="#recommendations" class="mobile-nav-link" role="menuitem">Recommendations</a></li>
+            <li><a href="#contact"         class="mobile-nav-link" role="menuitem">Contact</a></li>
+            <li>
+                <a href="Akash_Kundu_Resume.pdf" download="Akash_Kundu_Resume.pdf" class="mobile-nav-link mobile-resume-link">
+                    <i data-lucide="download" aria-hidden="true"></i> Download Resume
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <main id="main-content">
+
+        <!-- ═══════════════════════════════════════════
+             HERO
+        ═══════════════════════════════════════════ -->
+        <section id="hero" class="section hero-section" aria-label="Introduction">
+            <div class="hero-bg-pattern" aria-hidden="true"></div>
+            <div class="container hero-container">
+
+                <div class="hero-content" data-animate="fade-up">
+                    <span class="hero-eyebrow">HELLO, I'M</span>
+                    <h1 class="hero-name">Akash<br>Kundu</h1>
+                    <p class="hero-title">
+                        <span class="title-dot" aria-hidden="true"></span>
+                        Business Systems Manager
                     </p>
-                    <p class="hero-description">
-                        By integrating advanced AI tools like <strong>Claude, Stitch, and Figma Make</strong>, I've transformed traditional QA and delivery workflows into automated powerhouses. I focus on reducing cognitive load for developers while maximizing quality and predictability for stakeholders.
->>>>>>> origin/main
-                    </p>
-                </div>
-                <div class="hero-image" data-reveal>
-                    <div class="image-container">
-<<<<<<< HEAD
-                        <img src="akash-portrait.jpg" alt="Akash Kundu Portrait">
-                        <div class="cert-tags">
-                            <span class="cert glass">PSM I</span>
-                            <span class="cert glass">ISTQB</span>
-                            <span class="cert glass">ACMP 4.0</span>
-=======
-                        <img src="https://via.placeholder.com/400x500/0B0B0B/00FFC2?text=AKASH+KUNDU" alt="Akash Kundu Portrait">
-                        <div class="cert-tags">
-                            <span class="cert glass">PSM I</span>
-                            <span class="cert glass">ISTQB</span>
->>>>>>> origin/main
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+                    <p class="hero-brand">Bringing clarity, structure and quality to software delivery.</p>
+                    <p class="hero-description">Technology professional with 6+ years of combined experience across software quality assurance, team leadership, Agile delivery and enterprise systems. I work at the intersection of business requirements, technical execution and continuous improvement.</p>
 
-        <!-- Stats Section -->
-        <section class="section stats">
-            <div class="container stats-grid">
-                <div class="stat-item" data-reveal>
-<<<<<<< HEAD
-                    <div class="stat-number accent-text">7+</div>
-=======
-                    <div class="stat-number accent-text">5+</div>
->>>>>>> origin/main
-                    <div class="stat-label">YEARS EXPERIENCE</div>
-                </div>
-                <div class="stat-item" data-reveal>
-                    <div class="stat-number accent-text">10+</div>
-                    <div class="stat-label">SUCCESSFUL PROJECTS</div>
-                </div>
-                <div class="stat-item" data-reveal>
-                    <div class="stat-number accent-text">100%</div>
-                    <div class="stat-label">AGILE COMPLIANCE</div>
-                </div>
-                <div class="stat-item" data-reveal>
-<<<<<<< HEAD
-                    <div class="stat-number accent-text">30+</div>
-                    <div class="stat-label">MODULES RELEASED FOR ERP</div>
-=======
-                    <div class="stat-number accent-text">40%</div>
-                    <div class="stat-label">QA SPEEDUP VIA AI</div>
->>>>>>> origin/main
-                </div>
-            </div>
-        </section>
+                    <div class="hero-location">
+                        <i data-lucide="map-pin" aria-hidden="true"></i>
+                        <span>Dhaka, Bangladesh</span>
+                    </div>
 
-        <!-- AI Productivity Stack -->
-        <section id="ai-stack" class="section ai-stack">
-            <div class="container">
-                <p class="accent-text subheader">THE DIGITAL STACK</p>
-                <h2>My AI Productivity Stack</h2>
-<<<<<<< HEAD
-                <div class="stack-grid stack-grid-5">
-=======
-                <div class="stack-grid">
->>>>>>> origin/main
-                    <div class="stack-card glass" data-reveal>
-                        <i data-lucide="message-square" class="accent-text"></i>
-                        <h3>Claude</h3>
-                        <p>Deep analytical support for backlog refinement and complex documentation drafting.</p>
-                    </div>
-                    <div class="stack-card glass" data-reveal>
-                        <i data-lucide="code" class="accent-text"></i>
-                        <h3>Stitch</h3>
-                        <p>Seamless data integration for automated project reporting and metrics.</p>
-                    </div>
-                    <div class="stack-card glass" data-reveal>
-<<<<<<< HEAD
-                        <i data-lucide="layout-dashboard" class="accent-text"></i>
-                        <h3>Jira</h3>
-                        <p>Expert-level project management and sprint tracking for agile workflows.</p>
-                    </div>
-                    <div class="stack-card glass" data-reveal>
-                        <i data-lucide="cpu" class="accent-text"></i>
-                        <h3>Antigravity</h3>
-                        <p>Leveraging advanced AI workspace orchestration for rapid development.</p>
-                    </div>
-                    <div class="stack-card glass" data-reveal>
-                        <i data-lucide="bar-chart-3" class="accent-text"></i>
-                        <h3>Power BI</h3>
-                        <p>Data visualization and business intelligence to drive data-driven decision-making.</p>
-=======
-                        <i data-lucide="pen-tool" class="accent-text"></i>
-                        <h3>Figma Make</h3>
-                        <p>Rapid prototyping and UX refinement for stakeholder alignment.</p>
->>>>>>> origin/main
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Career Narrative (Experience) -->
-        <section id="experience" class="section experience">
-            <div class="container">
-                <div class="narrative-layout">
-                    <div class="narrative-header" data-reveal>
-                        <h2>Career Narrative.</h2>
-                        <p>Evolution from meticulous QA engineering to high-level Scrum leadership.</p>
-                    </div>
-                    <div class="timeline">
-                        <div class="timeline-item" data-reveal>
-<<<<<<< HEAD
-                            <span class="date accent-text">01/06/2025 – CURRENT</span>
-                            <h3>Scrum Master (Sprint Manager)</h3>
-                            <p class="company">Efficient Software Solutions</p>
-                            <ul>
-                                <li>Expert-level scrum ceremonies and backlog refinement for high-velocity delivery.</li>
-                                <li>Orchestrating cross-functional teams to maximize productivity and predictability.</li>
-                            </ul>
-                        </div>
-                        <div class="timeline-item" data-reveal>
-                            <span class="date accent-text">01/06/2021 – 30/05/2025</span>
-                            <h3>Sr. SQA Engineer &amp; Team Lead</h3>
-                            <p class="company">Efficient Software Solutions</p>
-                            <ul>
-                                <li>Led quality assurance strategies and technical roadmap for enterprise ERP solutions.</li>
-                                <li>Managed a team of engineers to ensure robust testing protocols and high product quality.</li>
-                            </ul>
-                        </div>
-                        <div class="timeline-item" data-reveal>
-                            <span class="date accent-text">01/07/2020 – 31/06/2021</span>
-                            <h3>Jr SQA Engineer</h3>
-                            <p class="company">Dream71 Bd Ltd.</p>
-                            <ul>
-                                <li>Executed meticulous manual and automated testing for complex project modules.</li>
-                                <li>Contributed to the improvement of QA workflows and documentation accuracy.</li>
-                            </ul>
-                        </div>
-                        <div class="timeline-item" data-reveal>
-                            <span class="date accent-text">01/08/2019 – 31/02/2020</span>
-                            <h3>Project Coordinator (Internship)</h3>
-                            <p class="company">BASIS (Bangladesh Association of Software Information &amp; Services)</p>
-                            <ul>
-                                <li>Coordinated industry-wide projects and stakeholder communication under tight deadlines.</li>
-                                <li>Supported organizational excellence and project management during foundations.</li>
-                            </ul>
-=======
-                            <span class="date accent-text">PRESENT</span>
-                            <h3>Scrum Master</h3>
-                            <p class="company">Efficient Software Solutions</p>
-                            <ul>
-                                <li>Led diverse cross-functional teams using Scrum frameworks to achieve 25% faster sprint velocities.</li>
-                                <li>Implemented AI-automated QA protocols reducing manual testing overhead by 40%.</li>
-                            </ul>
-                        </div>
-                        <div class="timeline-item" data-reveal>
-                            <span class="date accent-text">OCT 2020 — DEC 2023</span>
-                            <h3>QA Lead / Senior QA Engineer</h3>
-                            <p class="company">Previous Organizations</p>
-                            <p>Mastered the precision of automated testing and quality governance across complex enterprise platforms.</p>
->>>>>>> origin/main
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Expertise -->
-        <section class="section expertise">
-            <div class="container expertise-grid">
-                <div class="expertise-category" data-reveal>
-                    <div class="category-header">
-                        <span class="dot accent-text">●</span>
-                        <h3>Agile & Leadership</h3>
-                    </div>
-                    <p class="skill-tag glass small">SCRUM CEREMONIES</p>
-                    <p class="skill-tag glass small">BACKLOG REFINEMENT</p>
-                    <p class="skill-tag glass small">STAKEHOLDER MGMT</p>
-                </div>
-                <div class="expertise-category" data-reveal>
-                    <div class="category-header">
-                        <span class="dot accent-text">●</span>
-                        <h3>QA & Engineering</h3>
-                    </div>
-                    <p class="skill-tag glass small">AUTOMATION FRAMEWORKS</p>
-                    <p class="skill-tag glass small">REGRESSION TESTING</p>
-                    <p class="skill-tag glass small">CI/CD PIPELINES</p>
-                </div>
-                <div class="expertise-category" data-reveal>
-                    <div class="category-header">
-                        <span class="dot accent-text">●</span>
-                        <h3>AI & Automation</h3>
-                    </div>
-                    <p class="skill-tag glass small">PROMPT ENGINEERING</p>
-                    <p class="skill-tag glass small">WORKFLOW AUTOMATION</p>
-                    <p class="skill-tag glass small">AI-DRIVEN PRODUCTIVITY</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Featured Work (Projects) -->
-        <section id="projects" class="section projects">
-            <div class="container">
-                <p class="accent-text subheader">CASE STUDIES</p>
-                <h2>Featured Work</h2>
-                <div class="projects-grid">
-                    <div class="project-card" data-reveal>
-                        <div class="project-thumb glass">
-<<<<<<< HEAD
-                             <img src="qsmart-erp.png" alt="Qsmart ERP">
-=======
-                             <img src="https://via.placeholder.com/600x400/1A1A1A/00FFC2?text=QSMART+ERP" alt="Qsmart ERP">
->>>>>>> origin/main
-                        </div>
-                        <div class="project-info">
-                            <span class="category accent-text small">ENTERPRISE SOLUTION</span>
-                            <h3>Qsmart ERP</h3>
-                            <p>Complete digital transformation of core business processes with AI integration.</p>
-                        </div>
-                    </div>
-                    <div class="project-card" data-reveal>
-                        <div class="project-thumb glass">
-<<<<<<< HEAD
-                             <img src="smartlotto.png" alt="Smartlotto">
-=======
-                             <img src="https://via.placeholder.com/600x400/1A1A1A/00FFC2?text=SMARTLOTTO" alt="Smartlotto">
->>>>>>> origin/main
-                        </div>
-                        <div class="project-info">
-                            <span class="category accent-text small">FINTECH PLATFORM</span>
-                            <h3>Smartlotto</h3>
-                            <p>High-availability lottery and transaction management system with robust QA.</p>
-                        </div>
-                    </div>
-                    <div class="project-card" data-reveal>
-                        <div class="project-thumb glass">
-<<<<<<< HEAD
-                             <img src="oms.png" alt="OMS">
-=======
-                             <img src="https://via.placeholder.com/600x400/1A1A1A/00FFC2?text=OMS" alt="OMS">
->>>>>>> origin/main
-                        </div>
-                        <div class="project-info">
-                            <span class="category accent-text small">LOGISTICS</span>
-                            <h3>OMS</h3>
-                            <p>Optimizing complex order fulfillment through automated workflows.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact / Footer -->
-        <section id="contact" class="section contact">
-            <div class="container contact-content" data-reveal>
-                <h2 class="large-name">AKASH KUNDU</h2>
-                <div class="contact-details">
-                    <p>SCRUM MASTER | QA LEADER | AI AUTOMATION</p>
-                    <div class="contact-links">
-<<<<<<< HEAD
-                        <a href="mailto:Akashkundu.swe@gmail.com" class="accent-text">Akashkundu.swe@gmail.com</a>
-                        <span class="separator">|</span>
-                        <a href="tel:+8801720525254">+8801720525254</a>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/akashkundu" target="_blank" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
-                        <a href="https://github.com/AkashKundu" target="_blank" aria-label="GitHub"><i data-lucide="github"></i></a>
-                        <a href="https://wa.me/8801720525254" target="_blank" aria-label="WhatsApp">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 448 512" fill="currentColor" class="social-icon"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.5-2.8-23.2-8.5-44.2-27.1-16.4-14.6-27.4-32.7-30.6-38.1-3.2-5.5-.3-8.4 2.4-11.1 2.5-2.4 5.5-6.5 8.3-9.7 2.8-3.3 3.7-5.5 5.5-9.2 1.9-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.3 5.7 23.7 9.1 31.7 11.7 13.3 4.2 25.6 3.6 35.2 2.1 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+                    <div class="hero-cta-group">
+                        <a href="#experience" class="btn btn-primary" id="hero-experience-btn">
+                            View My Experience
+                            <i data-lucide="arrow-right" aria-hidden="true"></i>
                         </a>
-=======
-                        <a href="mailto:akash.kundu@example.com" class="accent-text">akash.kundu@example.com</a>
-                        <span class="separator">|</span>
-                        <a href="tel:+1234567890">+1 234 567 890</a>
+                        <a href="Akash_Kundu_Resume.pdf" download="Akash_Kundu_Resume.pdf" class="btn btn-secondary" id="hero-resume-btn">
+                            <i data-lucide="download" aria-hidden="true"></i>
+                            Download Resume
+                        </a>
                     </div>
-                    <div class="social-links">
-                        <a href="#"><i data-lucide="linkedin"></i></a>
-                        <a href="#"><i data-lucide="github"></i></a>
-                        <a href="#"><i data-lucide="twitter"></i></a>
->>>>>>> origin/main
+
+                    <div class="hero-social-links">
+                        <a href="https://www.linkedin.com/in/akash-kundu-9aa2a215a" target="_blank" rel="noopener noreferrer" class="social-link" id="hero-linkedin" aria-label="Akash Kundu on LinkedIn">
+                            <i data-lucide="linkedin" aria-hidden="true"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <div class="social-divider" aria-hidden="true"></div>
+                        <a href="https://github.com/AkashKundu" target="_blank" rel="noopener noreferrer" class="social-link" id="hero-github" aria-label="Akash Kundu on GitHub">
+                            <i data-lucide="github" aria-hidden="true"></i>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-portrait-side" data-animate="fade-left" aria-hidden="true">
+                    <div class="portrait-wrapper">
+                        <div class="portrait-geo-1"></div>
+                        <div class="portrait-geo-2"></div>
+                        <div class="portrait-geo-3"></div>
+                        <div class="portrait-frame">
+                            <img src="akash-portrait.jpg" alt="Professional portrait of Akash Kundu" class="portrait-img" loading="eager">
+                        </div>
+                        <div class="portrait-badge">
+                            <i data-lucide="briefcase" aria-hidden="true"></i>
+                            <div>
+                                <span class="badge-role">Business Systems Manager</span>
+                                <span class="badge-co">Efficient Software Solutions</span>
+                            </div>
+                        </div>
+                        <div class="portrait-cert-strip">
+                            <span class="cert-chip">PSM I</span>
+                            <span class="cert-chip">ISTQB</span>
+                            <span class="cert-chip">ACMP 4.0</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="#glance" class="hero-scroll-hint" aria-label="Scroll down">
+                <i data-lucide="chevrons-down" aria-hidden="true"></i>
+            </a>
+        </section>
+
+
+        <!-- ═══════════════════════════════════════════
+             CAREER AT A GLANCE
+        ═══════════════════════════════════════════ -->
+        <section id="glance" class="glance-section" aria-label="Career highlights">
+            <div class="container">
+                <div class="glance-grid">
+                    <div class="glance-item" data-animate="fade-up">
+                        <span class="glance-number" aria-label="Six plus years">6+</span>
+                        <span class="glance-label">Years of Combined Experience</span>
+                    </div>
+                    <div class="glance-divider" aria-hidden="true"></div>
+                    <div class="glance-item" data-animate="fade-up" data-delay="100">
+                        <span class="glance-number" aria-label="Three">3</span>
+                        <span class="glance-label">Scrum Teams Coordinated</span>
+                    </div>
+                    <div class="glance-divider" aria-hidden="true"></div>
+                    <div class="glance-item" data-animate="fade-up" data-delay="200">
+                        <span class="glance-number" aria-label="Approximately twenty-seven">~27</span>
+                        <span class="glance-label">Team Members Across Teams</span>
+                    </div>
+                    <div class="glance-divider" aria-hidden="true"></div>
+                    <div class="glance-item" data-animate="fade-up" data-delay="300">
+                        <span class="glance-number" aria-label="Three">3</span>
+                        <span class="glance-label">ERP-related Projects</span>
                     </div>
                 </div>
             </div>
         </section>
+
+
+        <!-- ═══════════════════════════════════════════
+             ABOUT ME
+        ═══════════════════════════════════════════ -->
+        <section id="about" class="section about-section" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="section-eyebrow">ABOUT ME</div>
+                <div class="about-grid">
+
+                    <div class="about-text" data-animate="fade-up">
+                        <h2 id="about-heading" class="section-heading">Connecting Business,<br>People and Technology</h2>
+                        <p>My professional journey began in software quality assurance, where I developed a strong understanding of software behaviour, quality standards and user expectations. Over time, I progressed into team leadership, Scrum and Agile delivery coordination.</p>
+                        <p>Today, I work as a Business Systems Manager, bringing together my experience in enterprise software, cross-functional collaboration, delivery coordination and systems governance.</p>
+                        <p>My approach centres on clear communication, structured execution, accountability, continuous improvement and delivering meaningful value to stakeholders.</p>
+                    </div>
+
+                    <div class="about-panel" data-animate="fade-up" data-delay="150">
+                        <h3 class="panel-heading">
+                            <i data-lucide="settings-2" aria-hidden="true"></i>
+                            How I Work
+                        </h3>
+                        <ul class="how-i-work" aria-label="Working principles">
+                            <li>
+                                <div class="how-icon" aria-hidden="true"><i data-lucide="users"></i></div>
+                                <span>People-first leadership</span>
+                            </li>
+                            <li>
+                                <div class="how-icon" aria-hidden="true"><i data-lucide="layout-grid"></i></div>
+                                <span>Structured execution</span>
+                            </li>
+                            <li>
+                                <div class="how-icon" aria-hidden="true"><i data-lucide="shield-check"></i></div>
+                                <span>Quality-driven delivery</span>
+                            </li>
+                            <li>
+                                <div class="how-icon" aria-hidden="true"><i data-lucide="handshake"></i></div>
+                                <span>Collaborative problem-solving</span>
+                            </li>
+                            <li>
+                                <div class="how-icon" aria-hidden="true"><i data-lucide="trending-up"></i></div>
+                                <span>Continuous improvement</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ═══════════════════════════════════════════
+             PROFESSIONAL EXPERIENCE
+        ═══════════════════════════════════════════ -->
+        <section id="experience" class="section experience-section" aria-labelledby="experience-heading">
+            <div class="container">
+                <div class="section-eyebrow">PROFESSIONAL EXPERIENCE</div>
+                <h2 id="experience-heading" class="section-heading">Career Timeline</h2>
+
+                <div class="timeline" role="list">
+
+                    <!-- ── Efficient Software Solutions ── -->
+                    <div class="timeline-company" role="listitem" data-animate="fade-up">
+                        <div class="company-header">
+                            <div class="company-meta">
+                                <div class="company-dot" aria-hidden="true"></div>
+                                <div>
+                                    <h3 class="company-name">Efficient Software Solutions Ltd.</h3>
+                                    <span class="company-location">
+                                        <i data-lucide="map-pin" aria-hidden="true"></i>
+                                        Dhaka, Bangladesh
+                                    </span>
+                                </div>
+                            </div>
+                            <span class="company-tenure">2021 – Present</span>
+                        </div>
+
+                        <div class="roles-stack">
+
+                            <article class="role-card role-current">
+                                <div class="role-top">
+                                    <div>
+                                        <h4 class="role-title">Business Systems Manager</h4>
+                                        <time class="role-period" datetime="2025-07">July 2025 – Present</time>
+                                    </div>
+                                    <span class="role-badge-current" aria-label="Current role">Current</span>
+                                </div>
+                                <ul class="role-bullets">
+                                    <li>Coordinated three dedicated Scrum teams comprising approximately 27 members across three ERP-related projects.</li>
+                                    <li>Facilitated Scrum ceremonies, sprint coordination and delivery progress tracking.</li>
+                                    <li>Collaborated with Product Owners, development leads, QA teams and Ireland-based business stakeholders.</li>
+                                    <li>Supported backlog coordination, dependency management, UAT and release readiness.</li>
+                                    <li>More recently undertook Business Systems responsibilities including access governance, RBAC mapping, departmental permission reviews, enterprise data standardisation, Forms Programme coordination and system ownership registers.</li>
+                                </ul>
+                                <div class="role-tags" aria-label="Key skills">
+                                    <span>Scrum</span><span>Agile</span><span>RBAC</span><span>ERP</span><span>Stakeholder Management</span>
+                                </div>
+                            </article>
+
+                            <article class="role-card">
+                                <div class="role-top">
+                                    <div>
+                                        <h4 class="role-title">Senior SQA Engineer &amp; Team Lead</h4>
+                                        <time class="role-period" datetime="2023-06">June 2023 – May 2025</time>
+                                    </div>
+                                </div>
+                                <ul class="role-bullets">
+                                    <li>Led QA operations including test planning, workload coordination and defect management across enterprise software projects.</li>
+                                    <li>Mentored QA team members, coordinated sprint-level testing activities and supported release validation.</li>
+                                    <li>Collaborated with development teams to improve quality standards, testing practices and delivery predictability.</li>
+                                </ul>
+                                <div class="role-tags">
+                                    <span>QA Leadership</span><span>Test Planning</span><span>Defect Management</span><span>Mentoring</span>
+                                </div>
+                            </article>
+
+                            <article class="role-card">
+                                <div class="role-top">
+                                    <div>
+                                        <h4 class="role-title">SQA Engineer</h4>
+                                        <time class="role-period" datetime="2021-07">July 2021 – May 2023</time>
+                                    </div>
+                                </div>
+                                <ul class="role-bullets">
+                                    <li>Performed software testing, API testing, defect reporting and regression testing for enterprise software projects.</li>
+                                    <li>Contributed to quality assurance processes and test documentation across multiple product modules.</li>
+                                </ul>
+                                <div class="role-tags">
+                                    <span>Software Testing</span><span>API Testing</span><span>Regression Testing</span>
+                                </div>
+                            </article>
+
+                        </div>
+                    </div>
+
+                    <!-- ── Dream71 ── -->
+                    <div class="timeline-company" role="listitem" data-animate="fade-up" data-delay="100">
+                        <div class="company-header">
+                            <div class="company-meta">
+                                <div class="company-dot" aria-hidden="true"></div>
+                                <div>
+                                    <h3 class="company-name">Dream71 Bangladesh Ltd.</h3>
+                                    <span class="company-location">
+                                        <i data-lucide="map-pin" aria-hidden="true"></i>
+                                        Dhaka, Bangladesh
+                                    </span>
+                                </div>
+                            </div>
+                            <span class="company-tenure">2020 – 2021</span>
+                        </div>
+                        <div class="roles-stack">
+                            <article class="role-card">
+                                <div class="role-top">
+                                    <div>
+                                        <h4 class="role-title">Junior QA Engineer</h4>
+                                        <time class="role-period" datetime="2020-07">July 2020 – June 2021</time>
+                                    </div>
+                                </div>
+                                <ul class="role-bullets">
+                                    <li>Contributed to software quality assurance activities across multiple projects.</li>
+                                    <li>Supported QA efforts on the UNDP Timor-Leste Parliament application, ensuring software quality and reliability.</li>
+                                </ul>
+                                <div class="role-tags">
+                                    <span>QA</span><span>Software Testing</span><span>UNDP Project</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- ── BASIS ── -->
+                    <div class="timeline-company" role="listitem" data-animate="fade-up" data-delay="200">
+                        <div class="company-header">
+                            <div class="company-meta">
+                                <div class="company-dot company-dot-sm" aria-hidden="true"></div>
+                                <div>
+                                    <h3 class="company-name">BASIS <span class="company-name-sub">(Bangladesh Association of Software &amp; IT Services)</span></h3>
+                                    <span class="company-location">
+                                        <i data-lucide="map-pin" aria-hidden="true"></i>
+                                        Dhaka, Bangladesh
+                                    </span>
+                                </div>
+                            </div>
+                            <span class="company-tenure">2019 – 2020</span>
+                        </div>
+                        <div class="roles-stack">
+                            <article class="role-card">
+                                <div class="role-top">
+                                    <div>
+                                        <h4 class="role-title">Project Coordinator <span class="role-internship">(Internship)</span></h4>
+                                        <time class="role-period" datetime="2019-08">August 2019 – February 2020</time>
+                                    </div>
+                                </div>
+                                <ul class="role-bullets">
+                                    <li>Gained early experience in project coordination, stakeholder communication and administrative support within the IT industry association.</li>
+                                </ul>
+                                <div class="role-tags">
+                                    <span>Project Coordination</span><span>Stakeholder Communication</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ═══════════════════════════════════════════
+             SELECTED WORK
+        ═══════════════════════════════════════════ -->
+        <section id="work" class="section work-section" aria-labelledby="work-heading">
+            <div class="container">
+                <div class="section-eyebrow">SELECTED WORK</div>
+                <h2 id="work-heading" class="section-heading">Turning Complexity into<br>Structured Delivery</h2>
+
+                <div class="case-studies" role="list">
+
+                    <!-- CS 01 -->
+                    <article class="cs-card" role="listitem" data-animate="fade-up">
+                        <div class="cs-visual" style="background-image: url('cs-agile.png')" aria-hidden="true">
+                            <div class="cs-visual-overlay"></div>
+                        </div>
+                        <div class="cs-body">
+                            <div class="cs-meta-top">
+                                <span class="cs-number" aria-label="Case study one">01</span>
+                                <span class="cs-category">Agile Delivery &amp; Project Coordination</span>
+                            </div>
+                            <h3 class="cs-title">Multi-team Agile Delivery</h3>
+                            <p class="cs-summary">Coordinated three dedicated Scrum teams across ERP-related software projects, facilitating Scrum ceremonies, sprint tracking, cross-team communication, blocker follow-up and release readiness support for Ireland-based business stakeholders.</p>
+                            <div class="cs-detail">
+                                <div class="cs-detail-row">
+                                    <span class="cs-detail-label">Business Context</span>
+                                    <span class="cs-detail-value">Three parallel ERP-related software projects requiring aligned sprint cadence and international stakeholder visibility.</span>
+                                </div>
+                                <div class="cs-detail-row">
+                                    <span class="cs-detail-label">My Role</span>
+                                    <span class="cs-detail-value">Scrum coordination, delivery tracking, stakeholder communication</span>
+                                </div>
+                            </div>
+                            <div class="cs-skills-row">
+                                <span>Scrum</span><span>Agile</span><span>Jira</span><span>Sprint Planning</span><span>Backlog Coordination</span>
+                            </div>
+                            <button type="button" class="btn btn-case-study" data-case-study="01" aria-label="View Multi-team Agile Delivery case study">
+                                View Case Study
+                                <i data-lucide="arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- CS 02 -->
+                    <article class="cs-card cs-card-alt" role="listitem" data-animate="fade-up" data-delay="100">
+                        <div class="cs-body">
+                            <div class="cs-meta-top">
+                                <span class="cs-number" aria-label="Case study two">02</span>
+                                <span class="cs-category">Business Systems &amp; Governance</span>
+                            </div>
+                            <h3 class="cs-title">Enterprise Systems &amp; Access Governance</h3>
+                            <p class="cs-summary">Contributed to role-based access control mapping, departmental permission reviews, system ownership mapping, access exception handling and governance documentation for enterprise software platforms.</p>
+                            <div class="cs-detail">
+                                <div class="cs-detail-row">
+                                    <span class="cs-detail-label">Business Context</span>
+                                    <span class="cs-detail-value">Enterprise systems requiring structured permission accountability, role clarity and audit-ready ownership tracking.</span>
+                                </div>
+                                <div class="cs-detail-row">
+                                    <span class="cs-detail-label">My Role</span>
+                                    <span class="cs-detail-value">Access governance mapping, permission reviews, documentation</span>
+                                </div>
+                            </div>
+                            <div class="cs-skills-row">
+                                <span>RBAC</span><span>Access Governance</span><span>ERP</span><span>Documentation</span>
+                            </div>
+                            <button type="button" class="btn btn-case-study" data-case-study="02" aria-label="View Enterprise Systems case study">
+                                View Case Study
+                                <i data-lucide="arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <div class="cs-visual" style="background-image: url('cs-governance.png')" aria-hidden="true">
+                            <div class="cs-visual-overlay"></div>
+                        </div>
+                    </article>
+
+                    <!-- CS 03 -->
+                    <article class="cs-card" role="listitem" data-animate="fade-up" data-delay="150">
+                        <div class="cs-visual" style="background-image: url('cs-data.png')" aria-hidden="true">
+                            <div class="cs-visual-overlay"></div>
+                        </div>
+                        <div class="cs-body">
+                            <div class="cs-meta-top">
+                                <span class="cs-number" aria-label="Case study three">03</span>
+                                <span class="cs-category">Business Systems &amp; Digital Transformation</span>
+                            </div>
+                            <h3 class="cs-title">Enterprise Data &amp; Forms Standardisation</h3>
+                            <p class="cs-summary">Supported enterprise data field standardisation and Forms Programme coordination, ensuring alignment with business requirements and structured implementation across organisational systems and workflows.</p>
+                            <div class="cs-detail">
+                                <div class="cs-detail-row">
+                                    <span class="cs-detail-label">Business Context</span>
+                                    <span class="cs-detail-value">Cross-organisational systems and operational forms needing consistent data structures and requirement alignment.</span>
+                                </div>
+                                <div class="cs-detail-row">
+                                    <span class="cs-detail-label">My Role</span>
+                                    <span class="cs-detail-value">Data standardisation support, forms coordination, requirements alignment</span>
+                                </div>
+                            </div>
+                            <div class="cs-skills-row">
+                                <span>Data Standardisation</span><span>Business Analysis</span><span>Process Documentation</span>
+                            </div>
+                            <button type="button" class="btn btn-case-study" data-case-study="03" aria-label="View Data and Forms case study">
+                                View Case Study
+                                <i data-lucide="arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- CS 04 -->
+                    <article class="cs-card cs-card-alt" role="listitem" data-animate="fade-up" data-delay="200">
+                        <div class="cs-body">
+                            <div class="cs-meta-top">
+                                <span class="cs-number" aria-label="Case study four">04</span>
+                                <span class="cs-category">QA Leadership</span>
+                            </div>
+                            <h3 class="cs-title">Software Quality &amp; Release Readiness</h3>
+                            <p class="cs-summary">Led QA team coordination, test planning, defect management, UAT support and quality validation activities, collaborating closely with development teams to ensure consistent release readiness across enterprise software projects.</p>
+                            <div class="cs-detail">
+                                <div class="cs-detail-row">
+                                    <span class="cs-detail-label">Business Context</span>
+                                    <span class="cs-detail-value">Enterprise software releases requiring coordinated QA planning, structured defect triage and UAT support.</span>
+                                </div>
+                                <div class="cs-detail-row">
+                                    <span class="cs-detail-label">My Role</span>
+                                    <span class="cs-detail-value">QA leadership, test planning, defect management, UAT</span>
+                                </div>
+                            </div>
+                            <div class="cs-skills-row">
+                                <span>QA Leadership</span><span>Test Planning</span><span>UAT</span><span>TestRail</span>
+                            </div>
+                            <button type="button" class="btn btn-case-study" data-case-study="04" aria-label="View QA Leadership case study">
+                                View Case Study
+                                <i data-lucide="arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <div class="cs-visual" style="background-image: url('cs-qa.png')" aria-hidden="true">
+                            <div class="cs-visual-overlay"></div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ═══════════════════════════════════════════
+             SKILLS
+        ═══════════════════════════════════════════ -->
+        <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+            <div class="container">
+                <div class="section-eyebrow">CORE EXPERTISE</div>
+                <h2 id="skills-heading" class="section-heading">Skills &amp; Capabilities</h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-cat" data-animate="fade-up">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon" aria-hidden="true">
+                                <i data-lucide="git-merge"></i>
+                            </div>
+                            <h3>Agile &amp; Delivery</h3>
+                        </div>
+                        <div class="skill-tags" role="list" aria-label="Agile and Delivery skills">
+                            <span role="listitem">Scrum</span>
+                            <span role="listitem">Agile Delivery</span>
+                            <span role="listitem">Sprint Planning</span>
+                            <span role="listitem">Backlog Coordination</span>
+                            <span role="listitem">Stakeholder Communication</span>
+                            <span role="listitem">Dependency Tracking</span>
+                            <span role="listitem">Jira</span>
+                            <span role="listitem">Confluence</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-cat" data-animate="fade-up" data-delay="100">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon" aria-hidden="true">
+                                <i data-lucide="server"></i>
+                            </div>
+                            <h3>Business Systems</h3>
+                        </div>
+                        <div class="skill-tags" role="list" aria-label="Business Systems skills">
+                            <span role="listitem">ERP Systems</span>
+                            <span role="listitem">Business Requirements</span>
+                            <span role="listitem">RBAC</span>
+                            <span role="listitem">Access Governance</span>
+                            <span role="listitem">Enterprise Data Standardisation</span>
+                            <span role="listitem">Process Documentation</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-cat" data-animate="fade-up" data-delay="150">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon" aria-hidden="true">
+                                <i data-lucide="shield"></i>
+                            </div>
+                            <h3>Quality Assurance</h3>
+                        </div>
+                        <div class="skill-tags" role="list" aria-label="Quality Assurance skills">
+                            <span role="listitem">Test Planning</span>
+                            <span role="listitem">API Testing</span>
+                            <span role="listitem">Regression Testing</span>
+                            <span role="listitem">Defect Management</span>
+                            <span role="listitem">UAT</span>
+                            <span role="listitem">TestRail</span>
+                            <span role="listitem">mabl</span>
+                            <span role="listitem">Testim</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-cat" data-animate="fade-up" data-delay="200">
+                        <div class="skill-cat-header">
+                            <div class="skill-cat-icon" aria-hidden="true">
+                                <i data-lucide="wrench"></i>
+                            </div>
+                            <h3>Technical Tools</h3>
+                        </div>
+                        <div class="skill-tags" role="list" aria-label="Technical Tools skills">
+                            <span role="listitem">SQL</span>
+                            <span role="listitem">Postman</span>
+                            <span role="listitem">Swagger</span>
+                            <span role="listitem">Git</span>
+                            <span role="listitem">Bitbucket</span>
+                            <span role="listitem">Zapier</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ═══════════════════════════════════════════
+             CREDENTIALS
+        ═══════════════════════════════════════════ -->
+        <section id="credentials" class="section credentials-section" aria-labelledby="credentials-heading">
+            <div class="container">
+                <div class="section-eyebrow">EDUCATION &amp; CERTIFICATIONS</div>
+                <h2 id="credentials-heading" class="section-heading">Credentials</h2>
+
+                <div class="credentials-layout">
+
+                    <div class="credentials-col" data-animate="fade-up">
+                        <h3 class="credentials-col-title">
+                            <i data-lucide="award" aria-hidden="true"></i>
+                            Professional Certifications
+                        </h3>
+                        <div class="cert-cards" role="list">
+
+                            <div class="cert-card" role="listitem">
+                                <div class="cert-icon-wrap" aria-hidden="true">
+                                    <i data-lucide="badge-check"></i>
+                                </div>
+                                <div class="cert-text">
+                                    <h4>Professional Scrum Master I <span class="cert-short">(PSM I)</span></h4>
+                                    <p class="cert-issuer">Scrum.org</p>
+                                </div>
+                            </div>
+
+                            <div class="cert-card" role="listitem">
+                                <div class="cert-icon-wrap" aria-hidden="true">
+                                    <i data-lucide="badge-check"></i>
+                                </div>
+                                <div class="cert-text">
+                                    <h4>Advance Certificate for Management Professional <span class="cert-short">(ACMP 4.0)</span></h4>
+                                    <p class="cert-issuer">Institute of Business Administration (IBA), University of Dhaka</p>
+                                </div>
+                            </div>
+
+                            <div class="cert-card" role="listitem">
+                                <div class="cert-icon-wrap" aria-hidden="true">
+                                    <i data-lucide="badge-check"></i>
+                                </div>
+                                <div class="cert-text">
+                                    <h4>ISTQB Certified Tester Foundation Level <span class="cert-short">(CTFL)</span></h4>
+                                    <p class="cert-issuer">ISTQB</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="credentials-col" data-animate="fade-up" data-delay="150">
+                        <h3 class="credentials-col-title">
+                            <i data-lucide="graduation-cap" aria-hidden="true"></i>
+                            Education
+                        </h3>
+                        <div class="edu-cards" role="list">
+
+                            <div class="edu-card" role="listitem">
+                                <div class="edu-year-wrap">
+                                    <span class="edu-year">2022</span>
+                                </div>
+                                <div class="edu-text">
+                                    <h4>Professional Master's in Applied Statistics &amp; Data Science</h4>
+                                    <p class="edu-institution">Jahangirnagar University</p>
+                                </div>
+                            </div>
+
+                            <div class="edu-card" role="listitem">
+                                <div class="edu-year-wrap">
+                                    <span class="edu-year">2019</span>
+                                </div>
+                                <div class="edu-text">
+                                    <h4>Bachelor of Science in Software Engineering</h4>
+                                    <p class="edu-institution">Daffodil International University</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ═══════════════════════════════════════════
+             RECOMMENDATIONS
+        ═══════════════════════════════════════════ -->
+        <section id="recommendations" class="section recommendations-section" aria-labelledby="rec-heading">
+            <div class="container">
+                <div class="section-eyebrow">RECOMMENDATIONS</div>
+                <h2 id="rec-heading" class="section-heading">Trusted by People I've Worked With</h2>
+                <p class="section-subtext">Professional recommendations from former managers and team members.</p>
+
+                <div class="rec-grid" role="list">
+
+                    <article class="rec-card" role="listitem" data-animate="fade-up">
+                        <div class="rec-quote-mark" aria-hidden="true">&ldquo;</div>
+                        <blockquote class="rec-text">
+                            <p>One of Akash's greatest strengths is his communication and ability to drive people and processes without losing sight of the overall objective. He is professional, capable, organised and someone I found very easy to work with and rely upon.</p>
+                        </blockquote>
+                        <footer class="rec-footer">
+                            <div class="rec-avatar" aria-hidden="true">BM</div>
+                            <div class="rec-info">
+                                <cite class="rec-name">Brian McLoughlin</cite>
+                                <span class="rec-designation">Business Analyst at Homecare Medical</span>
+                                <span class="rec-relationship">Former Direct Manager &middot; <time datetime="2026-08-17">August 17, 2026</time></span>
+                            </div>
+                        </footer>
+                        <a href="https://www.linkedin.com/in/akash-kundu-9aa2a215a" target="_blank" rel="noopener noreferrer" class="rec-linkedin-btn" aria-label="Read Brian McLoughlin's full recommendation on LinkedIn">
+                            <i data-lucide="linkedin" aria-hidden="true"></i>
+                            Read Full Recommendation
+                        </a>
+                    </article>
+
+                    <article class="rec-card" role="listitem" data-animate="fade-up" data-delay="150">
+                        <div class="rec-quote-mark" aria-hidden="true">&ldquo;</div>
+                        <blockquote class="rec-text">
+                            <p>Akash is a supportive, approachable and dependable leader. He was always willing to guide the team, share his knowledge and help us overcome challenges. I particularly appreciated his calm and practical approach, especially when dealing with tight deadlines or challenging situations.</p>
+                        </blockquote>
+                        <footer class="rec-footer">
+                            <div class="rec-avatar" aria-hidden="true">SK</div>
+                            <div class="rec-info">
+                                <cite class="rec-name">Subir Kundu</cite>
+                                <span class="rec-designation">SQA Engineer at BRAC IT</span>
+                                <span class="rec-relationship">Former Direct Report &middot; <time datetime="2026-08-17">August 17, 2026</time></span>
+                            </div>
+                        </footer>
+                        <a href="https://www.linkedin.com/in/akash-kundu-9aa2a215a" target="_blank" rel="noopener noreferrer" class="rec-linkedin-btn" aria-label="Read Subir Kundu's full recommendation on LinkedIn">
+                            <i data-lucide="linkedin" aria-hidden="true"></i>
+                            Read Full Recommendation
+                        </a>
+                    </article>
+
+                </div>
+
+                <div class="rec-cta" data-animate="fade-up">
+                    <a href="https://www.linkedin.com/in/akash-kundu-9aa2a215a" target="_blank" rel="noopener noreferrer" class="linkedin-profile-link" id="view-linkedin-profile">
+                        <i data-lucide="linkedin" aria-hidden="true"></i>
+                        View LinkedIn Profile
+                        <i data-lucide="external-link" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ═══════════════════════════════════════════
+             CONTACT
+        ═══════════════════════════════════════════ -->
+        <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="contact-inner" data-animate="fade-up">
+                    <div class="section-eyebrow">CONTACT</div>
+                    <h2 id="contact-heading" class="section-heading">Let's Connect</h2>
+                    <p class="contact-subtext">Open to discussions about technology leadership, Agile delivery, business systems and professional opportunities.</p>
+
+                    <div class="contact-links-grid">
+                        <a href="mailto:Akashkundu.swe@gmail.com" class="contact-link-card" id="contact-email">
+                            <div class="contact-link-icon" aria-hidden="true"><i data-lucide="mail"></i></div>
+                            <div>
+                                <span class="contact-link-label">Email</span>
+                                <span class="contact-link-value">Akashkundu.swe@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+8801720525254" class="contact-link-card" id="contact-phone">
+                            <div class="contact-link-icon" aria-hidden="true"><i data-lucide="phone"></i></div>
+                            <div>
+                                <span class="contact-link-label">Phone</span>
+                                <span class="contact-link-value">+880 1720 525254</span>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/akash-kundu-9aa2a215a" target="_blank" rel="noopener noreferrer" class="contact-link-card" id="contact-linkedin">
+                            <div class="contact-link-icon" aria-hidden="true"><i data-lucide="linkedin"></i></div>
+                            <div>
+                                <span class="contact-link-label">LinkedIn</span>
+                                <span class="contact-link-value">linkedin.com/in/akash-kundu-9aa2a215a</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/AkashKundu" target="_blank" rel="noopener noreferrer" class="contact-link-card" id="contact-github">
+                            <div class="contact-link-icon" aria-hidden="true"><i data-lucide="github"></i></div>
+                            <div>
+                                <span class="contact-link-label">GitHub</span>
+                                <span class="contact-link-value">github.com/AkashKundu</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
+
+    <!-- ═══════════════════════════════════════════
+         FOOTER
+    ═══════════════════════════════════════════ -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container footer-inner">
+            <span class="footer-brand">Akash Kundu</span>
+            <span class="footer-copy">&copy; 2026 &nbsp;&middot;&nbsp; Designed with care.</span>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/akash-kundu-9aa2a215a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer-social-link">
+                    <i data-lucide="linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://github.com/AkashKundu" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="footer-social-link">
+                    <i data-lucide="github" aria-hidden="true"></i>
+                </a>
+                <a href="https://wa.me/8801720525254" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="footer-social-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.5-2.8-23.2-8.5-44.2-27.1-16.4-14.6-27.4-32.7-30.6-38.1-3.2-5.5-.3-8.4 2.4-11.1 2.5-2.4 5.5-6.5 8.3-9.7 2.8-3.3 3.7-5.5 5.5-9.2 1.9-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.3 5.7 23.7 9.1 31.7 11.7 13.3 4.2 25.6 3.6 35.2 2.1 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════════
+         CASE STUDY MODAL
+    ═══════════════════════════════════════════ -->
+    <div class="modal-backdrop" id="cs-modal" role="dialog" aria-modal="true" aria-labelledby="cs-modal-title" hidden>
+        <div class="modal-panel">
+            <div class="modal-header">
+                <div class="modal-header-meta">
+                    <span class="cs-number" id="cs-modal-num">01</span>
+                    <span class="cs-category" id="cs-modal-cat">Category</span>
+                </div>
+                <button type="button" class="modal-close" id="cs-modal-close" aria-label="Close case study">
+                    <i data-lucide="x" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-visual" id="cs-modal-visual" aria-hidden="true"></div>
+            <div class="modal-body">
+                <h3 class="modal-title" id="cs-modal-title">Case Study Title</h3>
+                <div class="modal-section">
+                    <h4>Business Context</h4>
+                    <p id="cs-modal-context"></p>
+                </div>
+                <div class="modal-section">
+                    <h4>My Role</h4>
+                    <p id="cs-modal-role"></p>
+                </div>
+                <div class="modal-section">
+                    <h4>Key Contributions</h4>
+                    <ul class="modal-bullets" id="cs-modal-contributions"></ul>
+                </div>
+                <div class="modal-section">
+                    <h4>Skills Applied</h4>
+                    <div class="cs-skills-row" id="cs-modal-skills"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="script.js"></script>
-    <script>
-        // Initialize Lucide icons
-        lucide.createIcons();
-    </script>
+    <script>lucide.createIcons();</script>
 </body>
 </html>
